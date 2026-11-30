@@ -1,0 +1,46 @@
+============================================================
+        TP - CIENCIA DA COMPUTACAO
+============================================================
+
+Usuario: aluno
+Diretorio de trabalho: /home/aluno/trabalho
+Dados da avaliacao:    /dados
+
+Ferramentas disponiveis:
+  vi / vim
+  python3
+  gcc
+  OpenMP (-fopenmp)
+  make
+  /usr/bin/time
+
+Use:
+  cat /dados/README.txt
+
+para visualizar os conjuntos de dados disponiveis.
+============================================================
+
+Threads=1
+Tempo total: 0.103423 segundos
+Tempo total: 0.098923 segundos
+Tempo total: 0.099797 segundos
+Tempo total: 0.100889 segundos
+Tempo total: 0.104779 segundos
+Threads=2
+Tempo total: 0.056868 segundos
+Tempo total: 0.054345 segundos
+Tempo total: 0.055662 segundos
+Tempo total: 0.056259 segundos
+Tempo total: 0.054694 segundos
+Threads=4
+Tempo total: 0.035190 segundos
+Tempo total: 0.043053 segundos
+Tempo total: 0.042182 segundos
+Tempo total: 0.042019 segundos
+Tempo total: 0.031860 segundos
+Threads=8
+Tempo total: 0.030409 segundos
+Tempo total: 0.029047 segundos
+Tempo total: 0.030313 segundos
+Tempo total: 0.030355 segundos
+Tempo total: 0.029119 segundos

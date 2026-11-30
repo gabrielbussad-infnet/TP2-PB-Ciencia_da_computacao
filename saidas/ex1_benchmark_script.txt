@@ -1,0 +1,27 @@
+============================================================
+        TP - CIENCIA DA COMPUTACAO
+============================================================
+
+Usuario: aluno
+Diretorio de trabalho: /home/aluno/trabalho
+Dados da avaliacao:    /dados
+
+Ferramentas disponiveis:
+  vi / vim
+  python3
+  gcc
+  OpenMP (-fopenmp)
+  make
+  /usr/bin/time
+
+Use:
+  cat /dados/README.txt
+
+para visualizar os conjuntos de dados disponiveis.
+============================================================
+
+Threads    Tempo           Speedup   
+1          0.097412        1.00      
+2          0.050143        1.94      
+4          0.027941        3.49      
+8          0.028050        3.47      

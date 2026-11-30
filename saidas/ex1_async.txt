@@ -1,0 +1,74 @@
+============================================================
+        TP - CIENCIA DA COMPUTACAO
+============================================================
+
+Usuario: aluno
+Diretorio de trabalho: /home/aluno/trabalho
+Dados da avaliacao:    /dados
+
+Ferramentas disponiveis:
+  vi / vim
+  python3
+  gcc
+  OpenMP (-fopenmp)
+  make
+  /usr/bin/time
+
+Use:
+  cat /dados/README.txt
+
+para visualizar os conjuntos de dados disponiveis.
+============================================================
+
+arquivo_01.txt
+Linhas: 50000
+Palavras: 491682
+
+arquivo_02.txt
+Linhas: 50000
+Palavras: 491661
+
+arquivo_03.txt
+Linhas: 50000
+Palavras: 491828
+
+arquivo_04.txt
+Linhas: 50000
+Palavras: 491565
+
+arquivo_05.txt
+Linhas: 50000
+Palavras: 491223
+
+arquivo_06.txt
+Linhas: 50000
+Palavras: 491616
+
+arquivo_07.txt
+Linhas: 50000
+Palavras: 492012
+
+arquivo_08.txt
+Linhas: 50000
+Palavras: 491616
+
+arquivo_09.txt
+Linhas: 50000
+Palavras: 491744
+
+arquivo_10.txt
+Linhas: 50000
+Palavras: 491288
+
+arquivo_11.txt
+Linhas: 50000
+Palavras: 491573
+
+arquivo_12.txt
+Linhas: 50000
+Palavras: 491934
+
+Arquivos processados: 12
+Total de linhas: 600000
+Total de palavras: 5899742
+Tempo total: 0.293574 segundos

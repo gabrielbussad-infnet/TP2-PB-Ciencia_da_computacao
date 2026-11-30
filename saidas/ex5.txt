@@ -1,0 +1,26 @@
+============================================================
+        TP - CIENCIA DA COMPUTACAO
+============================================================
+
+Usuario: aluno
+Diretorio de trabalho: /home/aluno/trabalho
+Dados da avaliacao:    /dados
+
+Ferramentas disponiveis:
+  vi / vim
+  python3
+  gcc
+  OpenMP (-fopenmp)
+  make
+  /usr/bin/time
+
+Use:
+  cat /dados/README.txt
+
+para visualizar os conjuntos de dados disponiveis.
+============================================================
+
+Capacidade: 50; itens: 24
+Recursivo: valor=788; chamadas=313726; tempo=0.047662s
+Memoização: valor=788; estados=947; tempo=0.000621s
+Itens escolhidos: ITEM_01, ITEM_03, ITEM_07, ITEM_08, ITEM_12, ITEM_18, ITEM_20, ITEM_22

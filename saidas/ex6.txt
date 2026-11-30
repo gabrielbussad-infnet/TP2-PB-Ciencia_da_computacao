@@ -1,0 +1,34 @@
+============================================================
+        TP - CIENCIA DA COMPUTACAO
+============================================================
+
+Usuario: aluno
+Diretorio de trabalho: /home/aluno/trabalho
+Dados da avaliacao:    /dados
+
+Ferramentas disponiveis:
+  vi / vim
+  python3
+  gcc
+  OpenMP (-fopenmp)
+  make
+  /usr/bin/time
+
+Use:
+  cat /dados/README.txt
+
+para visualizar os conjuntos de dados disponiveis.
+============================================================
+
+Barras: 100
+O(n²): 2550; 0.000304s
+Pilha monotônica: área=2550; tempo=0.000041s
+Barras: 1000
+O(n²): 250500; 0.072413s
+Pilha monotônica: área=250500; tempo=0.000392s
+Barras: 10000
+O(n²): interrompida após 2s (limite configurado)
+Pilha monotônica: área=25005000; tempo=0.003091s
+Barras: 100000
+O(n²): interrompida após 2s (limite configurado)
+Pilha monotônica: área=2500050000; tempo=0.032398s
